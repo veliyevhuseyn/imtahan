@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İmtahan Hazırlığı (V3)</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 90%; max-width: 600px; }
+        h2 { text-align: center; color: #333; }
+        textarea { width: 100%; height: 150px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #28a745; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; margin-top: 10px; transition: 0.3s; }
+        button:hover { background-color: #218838; }
+        .hidden { display: none; }
+        .question-box { margin-bottom: 20px; }
+        .q-text { font-size: 18px; font-weight: bold; margin-bottom: 15px; white-space: pre-wrap; line-height: 1.5; }
+        .options { display: flex; flex-direction: column; gap: 10px; }
+        .option-btn { background-color: #e9ecef; color: #333; text-align: left; border: 1px solid #ccc; padding: 12px; border-radius: 5px; cursor: pointer; line-height: 1.4; }
+        .option-btn:hover { background-color: #dfe4ea; }
+        .correct { background-color: #d4edda !important; border-color: #c3e6cb !important; color: #155724 !important; }
+        .wrong { background-color: #f8d7da !important; border-color: #f5c6cb !important; color: #721c24 !important; }
+        .result-box { text-align: center; font-size: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="setupScreen">
+    <h2>Sualları daxil et</h2>
+    <p style="font-size: 14px; color: #666;">Sualları kopyalayıb aşağıya yapışdırın (Format: 1. Sual... a) Cavab...)</p>
+    <textarea id="rawInput" placeholder="Sualları bura yapışdırın...">
+1.	Qəbuletmə üsuluna görə informasiyanın növlərinə aid olan variantı seçin.
+a)	vizual informasiya, taktil informasiya , dadla bağlı informasiya. 
+b)	audial informasiya, ədədi informasiya, iylə bağlı informasiya. 
+c)	iylə bağlı informasiya, mətni informasiya, vizual informasiya. 
+d)	audial informasiya, taktil informasiya, mətni informasiya.
+e)	dadla bağlı informasiya, iylə bağlı informasiya, qrafik informasiya.
+
+2.	Təqdim edilmə formasına görə informasiyanın növləri hansılardır? 
+a)	mətni informasiya, ədədi informasiya, qrafik informasiya, səs informasiyası, video informasiya. 
+b)	dadla bağlı informasiya, iylə bağlı informasiya, qrafik informasiya, mətni informasiya, video informasiya. 
+c)	ədədi informasiya, qrafik informasiya, audial informasiya, taktil informasiya, mətni informasiya. 
+d)	qrafik informasiya, səs informasiyası, audial informasiya, taktil informasiya, video informasiya.
+e)	vizual informasiya, mətni informasiya, ədədi informasiya, taktil informasiya , dadla bağlı informasiya. 
+
+3.	Kompüter şəbəkələrinin əsas komponentləri hansılardır? 
+a)	kompüterlər; kommunikasiya avadanlıqları; şəbəkə əməliyyat sistemləri, şəbəkə tətbiqləri,  əlaqə kanalları.
+b)	qrafik informasiya, səs informasiyası, audial informasiya, taktil informasiya, video informasiya.
+c)	şəbəkə əməliyyat sistemləri, vizual informasiya, taktil informasiya , dadla bağlı informasiya.
+d)	kompüterlər, iylə bağlı informasiya, mətni informasiya, vizual informasiya. 
+e)	kompüterlər, əlaqə kanalları, qrafik informasiya, səs informasiyası.
+
+4.	Server nədir? 
+a)	Şəbəkənin işini mərkəzləşdirilmiş şəkildə idarə edən və yaxud şəbəkənin digər kompüterlərinə öz resurslarını (fayl, printer, kartic, və s.) istifadəyə verən, müvafiq proqram təminatı ilə təchiz olunmuş, xüsusi ayrılmış yüksək məhsuldarlığa malik olan kompüterdir.
+b)	Serverin resurslarına (serverə) giriş əldə edən şəbəkə istifadəçisinin kompüteridir.
+c)	Verilmiş kompüterin resurslarına şəbəkənin digər kompüterlərindən giriş sorğularina xidmət üçün təyin edilmiş proqramdır.
+d)	Uzaqda yerləşən resurslara giriş üçün sorğuların yaradılması və göndərilməsi, həmçinin sorğuya uyğun olaraq istifadəçinin kompüterində informasiyanın alınması və əks etdirilməsi üçün təyin edilmiş proqramdır (misal, vebbrauzer).
+e)	Bir neçə əlaqə kanalını bir kanala kommutasiya edən qurğudur.
+5.	Kliyent kompüteri...
+a)	Serverin resurslarına (serverə) giriş əldə edən şəbəkə istifadəçisinin kompüteridir.
+b)	Verilmiş kompüterin resurslarına şəbəkənin digər kompüterlərindən giriş sorğularina xidmət üçün təyin edilmiş proqramdır.
+c)	Uzaqda yerləşən resurslara giriş üçün sorğuların yaradılması və göndərilməsi, həmçinin sorğuya uyğun olaraq istifadəçinin kompüterində informasiyanın alınması və əks etdirilməsi üçün təyin edilmiş proqramdır (misal, vebbrauzer).
+d)	Bir neçə əlaqə kanalını bir kanala kommutasiya edən qurğudur.
+e)	Şəbəkənin işini mərkəzləşdirilmiş şəkildə idarə edən xüsusi ayrılmış yüksək məhsuldarlığa malik olan kompüterdir.
+
+6.	Proqram server... 
+a)	verilmiş kompüterin resurslarına şəbəkənin digər kompüterlərindən giriş sorğularina xidmət üçün təyin edilmiş proqramdır.
+b)	Uzaqda yerləşən resurslara giriş üçün sorğuların yaradılması və göndərilməsi, həmçinin sorğuya uyğun olaraq istifadəçinin kompüterində informasiyanın alınması və əks etdirilməsi üçün təyin edilmiş proqramdır (misal, vebbrauzer).
+c)	Bir neçə əlaqə kanalını bir kanala kommutasiya edən qurğudur.
+d)	Şəbəkənin işini mərkəzləşdirilmiş şəkildə idarə edən xüsusi ayrılmış yüksək məhsuldarlığa malik olan kompüterdir
+e)	Serverin resurslarına (serverə) giriş əldə edən şəbəkə istifadəçisinin kompüteridir.
+
+7.	Proqram – kliyent...
+a)	uzaqda yerləşən resurslara giriş üçün sorğuların yaradılması və göndərilməsi, həmçinin sorğuya uyğun olaraq istifadəçinin kompüterində informasiyanın alınması və əks etdirilməsi üçün təyin edilmiş proqramdır
+b)	Bir neçə əlaqə kanalını bir kanala kommutasiya edən qurğudur
+c)	Şəbəkənin işini mərkəzləşdirilmiş şəkildə idarə edən xüsusi ayrılmış yüksək məhsuldarlığa malik olan kompüterdir
+d)	Serverin resurslarına (serverə) giriş əldə edən şəbəkə istifadəçisinin kompüteridir.
+e)	verilmiş kompüterin resurslarına şəbəkənin digər kompüterlərindən giriş sorğularina xidmət üçün təyin edilmiş proqramdır
+
+8.	Konsentrator nədir? 
+a)	bir neçə əlaqə kanalını bir kanala kommutasiya edən qurğudur.
+b)	Şəbəkənin işini mərkəzləşdirilmiş şəkildə idarə edən xüsusi ayrılmış yüksək məhsuldarlığa malik olan kompüterdir
+c)	Serverin resurslarına (serverə) giriş əldə edən şəbəkə istifadəçisinin kompüteridir.
+d)	verilmiş kompüterin resurslarına şəbəkənin digər kompüterlərindən giriş sorğularina xidmət üçün təyin edilmiş proqramdır
+e)	uzaqda yerləşən resurslara giriş üçün sorğuların yaradılması və göndərilməsi, həmçinin sorğuya uyğun olaraq istifadəçinin kompüterində informasiyanın alınması və əks etdirilməsi üçün təyin edilmiş proqramdır
+
+9.	Protokol nədir? 
+a)	kompüter şəbəkəsində verilənlərin ötürülməsi üçün qaydalar və razılaşmalar toplusudur.
+b)	rəqəmsal siqnallarının telefon xətləri vasitəsilə ötürülməsi üçün onları analoq formasına və əksinə çevirən qurğudur. 
+c)	müxtəlif iş yerlərindən digər kompüterlərdə olan fayllara girişə imkan verir.
+d)	istifadəçilərə digər kompüterlərdə qurulmuş proqramları istifadə etməyə imkan verir.
+e)	şəbəkədə məlumatların təqdimat formalarını və ötürülmə üsullarını, müxtəlif avadanlıqların birgə işləmə qaydalarını müəyyən edən standarlardır.
+10.	Modem nədir? 
+a)	rəqəmsal siqnallarının telefon xətləri vasitəsilə ötürülməsi üçün onları analoq formasına və əksinə çevirən qurğudur.
+b)	müxtəlif iş yerlərindən digər kompüterlərdə olan fayllara girişə imkan verir.
+c)	istifadəçilərə digər kompüterlərdə qurulmuş proqramları istifadə etməyə imkan verir.
+d)	şəbəkədə məlumatların təqdimat formalarını və ötürülmə üsullarını, müxtəlif avadanlıqların birgə işləmə qaydalarını müəyyən edən standarlardır.
+e)	kompüter şəbəkəsində verilənlərin ötürülməsi üçün qaydalar və razılaşmalar toplusudur.
+
+11.	Ünvanın bir şəkildən başqa şəklə çevirilməsi xüsusi ...... tərəfindən yerinə yetirilir.
+a)	Domen Adları xidməti (DNS)
+b)	Şəbəkə protokolları
+c)	Protokol
+d)	Lokal şəbəkələr
+e)	IP-ünvan 
+
+12.	Avtomatlaşdırılmış informasiya sistemi (AİS) nəyə deyilir?
+a)	Texniki vasitələrin, o cümlədən kompüter texnikasının bazasında reallaşdırılan, informasiya proseslərini avtomatlaşdırmağa, informasiya ehtiyatlarını daşıyıcılarında saxlamağa və emal etməyə imkan verən informasiya sisteminə ənənəvi olaraq AİS deyilir. 
+b)	Texniki vasitələri emal etməyə imkan verən informasiya sisteminə ənənəvi olaraq AİS deyilir. 
+c)	prosesləri avtomatlaşdırmağa AİS deyilir. 
+d)	informasiya ehtiyatlarını daşıyıcılarında saxlamağa və emal etməyə imkan verən informasiya sisteminə ənənəvi olaraq AİS deyilir. 
+e)	Bütün cavablar səhvdir.
+
+13.	İnformasiya-axtarış sistemləri nədir?
+a)	internetdə informasiya axtarışını həyata keçirməyə imkan verən web-interfeysli proqram-texniki kompleksidir.
+b)	saytlar arasında banerlərin mübadiləsini həyata keçirən web-saytlardır.
+c)	istifadəçilərə digər kompüterlərdə qurulmuş proqramları istifadə etməyə imkan verir.
+d)	şəbəkədə məlumatların təqdimat formalarını və ötürülmə üsullarını, müxtəlif avadanlıqların birgə işləmə qaydalarını müəyyən edən standarlardır.
+e)	kompüter şəbəkəsində verilənlərin ötürülməsi üçün qaydalar və razılaşmalar toplusudur.
+
+14.	Zipf “ranq-tezlik” asılılığının ifadəsi:
+a)	sözlərin mətndə rastgəlinmə ehtimalı onların ranqları ilə düz mütənasibdir*
+b)	sözlərin mətndə rastgəlinmə ehtimalı onların ranqları ilə tərs mütənasibdir
+c)	sözlərin mətndə rastgəlinmə ehtimalı onların ranqları ilə bərabərdir
+d)	sözlərin mətndə rastgəlinmə ehtimalı onların ranqlarından asılı deyil
+e)	sözlərin mətndə rastgəlinmə ehtimalı sərbəst kəmiyyətdir
+
+15.	Semantik axtarış nədir? 
+a)	 sənədlərin məzmununa görə onların axtarılması prosesidir
+b)	axtarış sorğusunda göstərilən formal əlamətlərə görə səndələrin axtarılması prosesidir
+c)	istifadəçinin sorğusuna uyğun olaraq, informasiya-axtarış sisteminin saxlancında ilkin sənədlərin və ya verilənlər bazalarında ikinci dərəcəli sənədlərin axtarılması prosesidir
+d)	axtarış sorğusuna uyğun olan faktların axtarılması prosesidir
+e)	saytlar arasında banerlərin mübadiləsini həyata keçirən web-saytlardır
+
+16.	Google AdWords proqramı nədir? 
+a)	Reklamçılara öz məhsul və xidmətlərinin maraqlı (bu məhsul və xidmətlərlə maraqlanabiləcək) şəxslərə çatdırılması imkanını verən qlobal reklam proqramıdır
+b)	Google Network məzmunlu saytlar şəbəkəsinə daxil edilmiş web-saytlara onların məzmunu ilə sıx bağlı olan qrafik və mətn tipli peklam və elanları avtomatik göstərməyə imkan verir
+c)	kitabların məzmunlarının indeksi olub, istifadəçiyə lazımi kitabı tapmağa imkan yaradır
+d)	Google-un pulsuz elektron poçt xidmətidir
+e)	internetdə nəşr olunmuş milyardlarla təsvirlər və onlar haqqında məlumatlar saxlanılır
+
+17.	Google AdSense proqramı nədir?
+a)	Google Network məzmunlu saytlar şəbəkəsinə daxil edilmiş web-saytlara onların məzmunu ilə sıx bağlı olan qrafik və mətn tipli peklam və elanları avtomatik göstərməyə imkan verir
+b)	kitabların məzmunlarının indeksi olub, istifadəçiyə lazımi kitabı tapmağa imkan yaradır
+c)	Google-un pulsuz elektron poçt xidmətidir
+d)	internetdə nəşr olunmuş milyardlarla təsvirlər və onlar haqqında məlumatlar saxlanılır
+e)	Reklamçılara öz məhsul və xidmətlərinin maraqlı (bu məhsul və xidmətlərlə maraqlanabiləcək) şəxslərə çatdırılması imkanını verən qlobal reklam proqramıdır
+
+18.	Google kitab axtarışı nədir?
+a)	kitabların məzmunlarının indeksi olub, istifadəçiyə lazımi kitabı tapmağa imkan yaradır.
+b)	Google-un pulsuz elektron poçt xidmətidir.
+c)	internetdə nəşr olunmuş milyardlarla təsvirlər və onlar haqqında məlumatlar saxlanılır.
+d)	Reklamçılara öz məhsul və xidmətlərinin maraqlı (bu məhsul və xidmətlərlə maraqlanabiləcək) şəxslərə çatdırılması imkanını verən qlobal reklam proqramıdır. 
+e)	Google Network məzmunlu saytlar şəbəkəsinə daxil edilmiş web-saytlara onların məzmunu ilə sıx bağlı olan qrafik və mətn tipli peklam və elanları avtomatik göstərməyə imkan verir.
+-
+19.	Mobil qurğular üçün Google məhsulları hansı funksiyaları təqdim edir?
+a)	 web-axtarış,  şəkillərin axtarışı,  Google Map,  WAP-axtarış,  Google SMS
+b)	Google News, Google Reader, Google Academy, web-axtarış, Google SMS
+c)	Google Reader, şəkillərin axtarışı,  Google Map
+d)	web-axtarış, Google Academy, Google Reader, WAP-axtarış
+e)	şəkillərin axtarışı, Google News, Google Reader
+
+20.	Google Academy-dən harada istifadə olunur?
+a)	elmi ədəbiyyatın axtarılması üçün istifadə olunur.
+b)	elmi ədəbiyyatın hazırlanması  üçün istifadə olunur
+c)	elmi ədəbiyyatın yenilənməsi üçün istifadə olunur
+d)	elmi ədəbiyyatın yüklənməsi üçün istifadə olunur
+e)	bütün variantlar səhvdir
+
+21.	Google-təqvim nədir?
+a)	Web-texnolgiya üzərində qurulmuş, istifadəçilər üçün vacib olan bütün təqvim məlumatlarını bir yerdə saxlamağa imkan verən pulsuz xidmətdir.
+b)	proqramı istifadəçilərə öz kompüterlərində asanlıqla axtarış aparmaq imkanı verən pulsuz müştəri proqramıdır. 
+c)	istifadəçilərə internet vasitəsilə Yer kürəsinin rəqəmsal 3D-modelini təqdim edən yeganə proqramdır.
+d)	mobil qurğular vasitəsilə ərazinin xəritəsi üzrə marşrutu müəyyən etməyə, lazımi yeri tapmağa, ərazinin sputnik vasitəsilə çəkilmiş təsvirlərinə baxmağa imkan verir.
+e)	istifadəçilərə internetdə sadə, asan, sürətlə və təhlükəsiz işləməyə imkan verən web-brauzerdir.
+
+22.	Google Desktop nədir? 
+a)	proqramı istifadəçilərə öz kompüterlərində asanlıqla axtarış aparmaq imkanı verən pulsuz müştəri proqramıdır. 
+b)	istifadəçilərə internet vasitəsilə Yer kürəsinin rəqəmsal 3D-modelini təqdim edən yeganə proqramdır.
+c)	mobil qurğular vasitəsilə ərazinin xəritəsi üzrə marşrutu müəyyən etməyə, lazımi yeri tapmağa, ərazinin sputnik vasitəsilə çəkilmiş təsvirlərinə baxmağa imkan verir.
+d)	istifadəçilərə internetdə sadə, asan, sürətlə və təhlükəsiz işləməyə imkan verən web-brauzerdir.
+e)	Web-texnolgiya üzərində qurulmuş, istifadəçilər üçün vacib olan bütün təqvim məlumatlarını bir yerdə saxlamağa imkan verən pulsuz xidmətdir.
+
+23.	Google Earth nədir? 
+a)	istifadəçilərə internet vasitəsilə Yer kürəsinin rəqəmsal 3D-modelini təqdim edən yeganə proqramdır.
+b)	mobil qurğular vasitəsilə ərazinin xəritəsi üzrə marşrutu müəyyən etməyə, lazımi yeri tapmağa, ərazinin sputnik vasitəsilə çəkilmiş təsvirlərinə baxmağa imkan verir.
+c)	istifadəçilərə internetdə sadə, asan, sürətlə və təhlükəsiz işləməyə imkan verən web-brauzerdir.
+d)	Web-texnolgiya üzərində qurulmuş, istifadəçilər üçün vacib olan bütün təqvim məlumatlarını bir yerdə saxlamağa imkan verən pulsuz xidmətdir.
+e)	proqramı istifadəçilərə öz kompüterlərində asanlıqla axtarış aparmaq imkanı verən pulsuz müştəri proqramıdır. 
+
+24.	Mobil qurğular üçün xəritələr...
+a)	mobil qurğular vasitəsilə ərazinin xəritəsi üzrə marşrutu müəyyən etməyə, lazımi yeri tapmağa, ərazinin sputnik vasitəsilə çəkilmiş təsvirlərinə baxmağa imkan verir.
+b)	istifadəçilərə internetdə sadə, asan, sürətlə və təhlükəsiz işləməyə imkan verən web-brauzerdir.
+c)	Web-texnolgiya üzərində qurulmuş, istifadəçilər üçün vacib olan bütün təqvim məlumatlarını bir yerdə saxlamağa imkan verən pulsuz xidmətdir.
+d)	proqramı istifadəçilərə öz kompüterlərində asanlıqla axtarış aparmaq imkanı verən pulsuz müştəri proqramıdır. 
+e)	istifadəçilərə internet vasitəsilə Yer kürəsinin rəqəmsal 3D-modelini təqdim edən yeganə proqramdır.
+
+25.	Google sistemində indeksləşdirmə hansı funsiyanı yerinə yetirir?
+a)	Gələcəkdə axtarışın həyata keçirilməsi üçün internetdə olan təqdimat formasından asılı olmayaraq bütün növ sənədlərin toplanması və saxlanılması həyata keçirilir.
+b)	Axtarış sorğularını dəqiqləşdirməyə imkan verən genişləndirilmiş axtarışdan, oxşar sorğulardan və digər alətlərdən istifadə edilir.
+c)	Mobil qurğular (smartfonlar, planşetlər, netbuklar və s.) vasitəsilə internetin xidmətlərindən istifadə edilməsi üçün xüsusi funksiyalar işlənib hazırlanmışdır.
+d)	Mövcud məlumat bazalarından real şəxslər, yerlər və əşyalar arasındakı əlaqələri nəzərə almaqla nəticələr çıxarılır və informasiya təqdim edilir.
+e)	Yalnız böyüklər üçün nəzərdə tutulmuş web-səhifələr, təsvirlər və videolar uşaqlar tərəfindən həyata keçirilən axtarışların nəticələrindən çıxarılır.
+
+26.	Google sistemində biliklər şəbəkəsi hansı funsiyanı yerinə yetirir?
+a)	Mövcud məlumat bazalarından real şəxslər, yerlər və əşyalar arasındakı əlaqələri nəzərə almaqla nəticələr çıxarılır və informasiya təqdim edilir.
+b)	Gələcəkdə axtarışın həyata keçirilməsi üçün internetdə olan təqdimat formasından asılı olmayaraq bütün növ sənədlərin toplanması və saxlanılması həyata keçirilir.
+c)	Axtarış sorğularını dəqiqləşdirməyə imkan verən genişləndirilmiş axtarışdan, oxşar sorğulardan və digər alətlərdən istifadə edilir.
+d)	Mobil qurğular (smartfonlar, planşetlər, netbuklar və s.) vasitəsilə internetin xidmətlərindən istifadə edilməsi üçün xüsusi funksiyalar işlənib hazırlanmışdır.
+e)	Yalnız böyüklər üçün nəzərdə tutulmuş web-səhifələr, təsvirlər və videolar uşaqlar tərəfindən həyata keçirilən axtarışların nəticələrindən çıxarılır.
+
+27.	Google sistemində mobil qurğular üçün xidmətlər dedikdə nə başa düşülür?
+a)	Mobil qurğular (smartfonlar, planşetlər, netbuklar və s.) vasitəsilə internetin xidmətlərindən istifadə edilməsi üçün xüsusi funksiyalar işlənib hazırlanmışdır.
+b)	Mövcud məlumat bazalarından real şəxslər, yerlər və əşyalar arasındakı əlaqələri nəzərə almaqla nəticələr çıxarılır və informasiya təqdim edilir.
+c)	Gələcəkdə axtarışın həyata keçirilməsi üçün internetdə olan təqdimat formasından asılı olmayaraq bütün növ sənədlərin toplanması və saxlanılması həyata keçirilir.
+d)	Axtarış sorğularını dəqiqləşdirməyə imkan verən genişləndirilmiş axtarışdan, oxşar sorğulardan və digər alətlərdən istifadə edilir.
+e)	Yalnız böyüklər üçün nəzərdə tutulmuş web-səhifələr, təsvirlər və videolar uşaqlar tərəfindən həyata keçirilən axtarışların nəticələrindən çıxarılır.
+
+28.	Google sistemində dəqiqləşdirmə dedikdə nə başa düşülür?
+a)	Axtarış sorğularını dəqiqləşdirməyə imkan verən genişləndirilmiş axtarışdan, oxşar sorğulardan və digər alətlərdən istifadə edilir.
+b)	Mobil qurğular (smartfonlar, planşetlər, netbuklar və s.) vasitəsilə internetin xidmətlərindən istifadə edilməsi üçün xüsusi funksiyalar işlənib hazırlanmışdır.
+c)	Yalnız böyüklər üçün nəzərdə tutulmuş web-səhifələr, təsvirlər və videolar uşaqlar tərəfindən həyata keçirilən axtarışların nəticələrindən çıxarılır.
+d)	Mövcud məlumat bazalarından real şəxslər, yerlər və əşyalar arasındakı əlaqələri nəzərə almaqla nəticələr çıxarılır və informasiya təqdim edilir.
+e)	Gələcəkdə axtarışın həyata keçirilməsi üçün internetdə olan təqdimat formasından asılı olmayaraq bütün növ sənədlərin toplanması və saxlanılması həyata keçirilir.
+
+29.	Google sistemində təhlükəsiz axtarış dedikdə nə başa düşülür?
+a)	Yalnız böyüklər üçün nəzərdə tutulmuş web-səhifələr, təsvirlər və videolar uşaqlar tərəfindən həyata keçirilən axtarışların nəticələrindən çıxarılır.
+b)	Mövcud məlumat bazalarından real şəxslər, yerlər və əşyalar arasındakı əlaqələri nəzərə almaqla nəticələr çıxarılır və informasiya təqdim edilir.
+c)	Gələcəkdə axtarışın həyata keçirilməsi üçün internetdə olan təqdimat formasından asılı olmayaraq bütün növ sənədlərin toplanması və saxlanılması həyata keçirilir.
+d)	Axtarış sorğularını dəqiqləşdirməyə imkan verən genişləndirilmiş axtarışdan, oxşar sorğulardan və digər alətlərdən istifadə edilir.
+e)	Mobil qurğular (smartfonlar, planşetlər, netbuklar və s.) vasitəsilə internetin xidmətlərindən istifadə edilməsi üçün xüsusi funksiyalar işlənib hazırlanmışdır.
+30.	- robot proqramı nədir? 
+a)	internetin informasiya ehtiyatlarını indeksləşdirərək onların obrazlarını yaradan proqramdır;
+b)	internetin informasiya ehtiyatlarının obrazlarını (indekslər çoxluğunu) özündə saxlayan məlumat bazasıdır; 
+c)	istifadəçilərin sorğularına əsasən axtarış sisteminin indekslər bazasında zəruri informasiyanın axtarışını həyata keçirən proqram sistemidir; 
+d)	 lazım olan informasiyanın axtarılması üçün istifadəçilərə informasiya-axtarış dilinin və CGI-skriptlərin köməyi ilə öz sorğularını formalaşdırmaq və axtarış sisteminə ötürmək, eləcə də axtarışın nəticəsini istifadəçiyə təqdim etmək üçün nəzərdə tutulur; 
+e)	 internet vasitəsilə istifadəçilərin İAS-a, daha doğrusu onların serverlərinə qoşulmasına imkan verən proqram təminatıdır.
+
+31.	indekslər basası nədir? 
+a)	internetin informasiya ehtiyatlarının obrazlarını (indekslər çoxluğunu) özündə saxlayan məlumat bazasıdır; 
+b)	internetin informasiya ehtiyatlarını indeksləşdirərək onların obrazlarını yaradan proqramdır;
+c)	istifadəçilərin sorğularına əsasən axtarış sisteminin indekslər bazasında zəruri informasiyanın axtarışını həyata keçirən proqram sistemidir; 
+d)	 lazım olan informasiyanın axtarılması üçün istifadəçilərə informasiya-axtarış dilinin və CGI-skriptlərin köməyi ilə öz sorğularını formalaşdırmaq və axtarış sisteminə ötürmək, eləcə də axtarışın nəticəsini istifadəçiyə təqdim etmək üçün nəzərdə tutulur; 
+e)	internet vasitəsilə istifadəçilərin İAS-a, daha doğrusu onların serverlərinə qoşulmasına imkan verən proqram təminatıdır.
+
+32.	Axtarış maşını nədir? 
+a)	istifadəçilərin sorğularına əsasən axtarış sisteminin indekslər bazasında zəruri informasiyanın axtarışını həyata keçirən proqram sistemidir
+b)	lazım olan informasiyanın axtarılması üçün istifadəçilərə informasiya-axtarış dilinin və CGI-skriptlərin köməyi ilə öz sorğularını formalaşdırmaq və axtarış sisteminə ötürmək, eləcə də axtarışın nəticəsini istifadəçiyə təqdim etmək üçün nəzərdə tutulur
+c)	internet vasitəsilə istifadəçilərin İAS-a, daha doğrusu onların serverlərinə qoşulmasına imkan verən proqram təminatıdır
+d)	internetin informasiya ehtiyatlarının obrazlarını (indekslər çoxluğunu) özündə saxlayan məlumat bazasıdır
+e)	internetin informasiya ehtiyatlarını indeksləşdirərək onların obrazlarını yaradan proqramdır
+
+33.	İnformatika hansı sözlərin ixtisarından yaranmışdır?
+a) informasiya+avtomatika
+b) informasiya+telematika
+c) informasiya+matematika
+d) informasiya+kibernetika
+e) informasiya+statistika
+34.	İnformatikanın elmi təriflərindən hansı daha doğrudur?
+a) informasiya metodları, vasitələri və texnologiyaları haqqında elmdir 
+b) informasiyanın emalı, axtarışı və verilməsi  haqqında elmdir
+c) informasiya texnologiyaları haqqında elmdir
+d) informasiyanın yaradılması, mühafizəsi və axtarış metodları haqqında elmdir
+e) informasiya sistemləri haqqında elmdir
+35.	 “İnformatika” elmi bir anlayış kimi ilk dəfə elmi ədəbiyyata kim tərəfindən daxil edilmişdir?
+a)	Fransız mütəxəssisləri tərəfindən 
+b)	Amerika mütəxəssisləri tərəfmdən
+ c)İtalyan mütəxəssisləri tərəfindən
+d)	Alman mütəxəssisləri tərəfindən
+e)	İngiltərə mütəxəssisləri tərəfindən
+36.	İnformatika elmi neçənci əsrdə elmi ədəbiyyata daxil edilmişdir? 
+a)XX əsrin 60-cı illərində 
+b)	XIX əsrdə
+c)	XV əsrin 60 illərində
+d)	XVI əsrin 20 illərində
+e)	XVII əsrin 50 illərində
+37.	İnformatika fənninin əsas tərkib hissələri hansılardır?
+a)	texniki təminat, proqram təminatı,  alqoritmlər və məsələnin EHM-də həlli üçün nəzəri üsullar
+b)	EHM-rin tətbiq sahələri, proqramlaşdırma dilləri və əməliyyat sistemləri
+c)	EHM-lərin yaranma tarixi və nəsilləri, texniki və proqram vasitələri, tətbiqi proqramlar
+d)	informasiya və onun növləri, informasiya emalının texniki vasitələri,        İKT-larının tətbiq sahələri
+e)	proqram təminatı, kompüter və informasiya şəbəkələri,  kompüterdən istifadə qaydaları
+38.	 İnformatikanın predmeti nədən ibarətdir?
+a)	informasiya texnologiyaları
+b)	informasiya axtarışı
+c)	informasiya verilişi
+d)	proqramlaşdırma
+e)	informasiya emalı
+39.	 Aşağıda informatikanın təcrübi inkişaf istiqamətlərindən ikisi verilir. Onları tapın.
+a)	proqramlaşdırma və avtomatlaşdırma
+b)	verilənlərin mühafizəsi və emalı
+c)	sistemləşdirmə və normallaşdırma
+d)	standartlaşdırma və mexanikləşdirmə
+e)	mexanikləşdirmə və avtomatlaşdırma
+
+40.	 İnformasiya nədir?
+a)	anlayışdır
+b)	xəbərdir
+c)	məlumatdır
+d)	verilənlərdir
+e)	bilikdir
+41.	İnsan üçün informasiyanın qeyri-müəyyənlik həddi necə adlanır?
+a)	entropiya
+b)	qeyri-müəyyənlik
+c)	distropiya
+d)	kriptoqrafiya
+e)	müəyyənlik
+
+42.	 Informasiyanin əsas mövcudluq formaları hansılardır?
+a)	informasiya, verilənlər və biliklər
+b)	məlumat, informasiya və biliklər
+c)	informasiya, biliklər və elmi nəticələr
+d)	məlumat, kodlaşdırılmış informasiya və informasiya məhsulu
+e)	informasiya, verilənlər və proqram nəticələri
+
+43.	 Verilənlər nədir?
+a)	informasiyanın fiziki mühafizə formasıdır 
+b)	məntiqi formada mühafizə edilən informasiyadır
+c)	təsvirlərin adekvat formada ifadəsidir
+d)	heç biri deyil
+e)	informasiyanın quruluşudur
+44.	Verilənlər ümumi halda nələrlə xarakterizə olunur?
+a)	ad, qiymət, tip və strukturla
+b)	çəki, ölçü, tip və növlərlə
+c)	qiymət, uzunluq, ölçü və adla
+d)	kəmiyyət, keyfiyyət, tip və forma ilə
+e)	kəmiyyət, keyfiyyət, ölçü və forma ilə
+
+45.	Fiziki mənada verilənləri informasiyaya çevirmək üçün nələr olmalıdır?
+a)	görmə, oxuma, aparat metodları
+b)	eşitmə, dinləmə, hesablama metodları
+c)	hiss, qavrama, təxəyyül metodları
+d)	kodlama, kodaçma, oxuma metodları
+e)	dinləmə, qavrama, hesablama metodları
+
+46.	Informasiyanın xassələri hansılardır?
+a)	obyektivlik, tamlıq, dəqiqlik, adekvatlıq, aktuallıq, anlaşıqlılıq
+b)	məntiqilik, kafilik, dəqiqlik, aktivlik, sonluluq, təhlükəsizlik
+c)	mötəbərlik, gerçəklik, aktuallıq, müasirlik, kütləvilik, yenilik
+d)	məzmunluluq, aktuallıq, izafilik, zərurilik, sərbəstlik, gerçəklik
+e)	tamlıq, yenilik, adekvatlıq, nəticəvilik, diskretlik, səlistlik
+
+47.	İnformasiyanın aktuallığı nədir?
+a)	informasiyanın cari vaxt müddətinə uyğunluq dərəcəsidir
+b)	informasiyanın axtarış və istifadə intensivliyidir
+c)	informasiyanın obyektivliyi və dolğunluğudur
+d)	informasiyanın məntiqi təzələnməsi və istifadə edilməsidir 
+e)	informasiyanın aktuallığı və dəqiqliyidir
+
+48.	Qapalı sistemlər necə adlanır?
+a)	model sistemləri
+b)	idarəetmə sistemləri
+c)	emal sistemləri
+d)	axtarış sistemləri
+e)	əməliyyat sistemləri
+
+49.	Kompüterdə emal edilən verilənlərin iki tipi aşağıda göstərilmişdir. Onları tapın.
+a)	simvol tipli verilənlər, məntiqi verilənlər
+b)	qrafiki verilənlər, təsvir verilənləri
+c)	sürüşkən mövqeli ədədlər, multimedia verilənləri
+d)	sabit mövqeli (vergüllü) ədədlər, onluq kəsrlər
+e)	dəyişən mövqeli ədədlər, təsvir verilənləri
+
+50.	Məntiqi verilənlərin kompüterdə təsviri hansı üsulla aparılır?
+a)	0 və 1
+b)	F və T
+c)	FALSE, TRUE
+d)	1 və 2
+e)	0 və 2
+
+51.	İnformasiyanın alınması, saxlanması, ötürülməsi, çevrilməsi və emalı hansı ümumi anlayışla ifadə edilir?           
+a)	informasiya prosesləri
+b)	informasiyanın saxlanması
+c)	informasiyanın işlənməsi
+d)	informasiyanın verilməsi
+e)	informasiyanın emalı
+
+52.	İnformasiya uzaq məsafələrə nələrlə ötürülür?
+a)	rabitə kanalları ilə
+b)	səslə
+c)	kabellərlə
+d)	markerlə
+e)	modemlə
+
+53.	Ötürmə zamanı informasiya hansı formadan hansı formaya çevrilir?
+a)	analoq formasından diskret formaya
+b)	siqnal formasından səs formasına
+c)	rəqəm formasından simvol formasına
+d)	heç bir formaya çevrilmir
+e)	simvol formasından ədəd formasına
+
+54.	Kodlaşdırma nədir?
+a)	informasiya obyektləri elementlərinin idarəedilən verilənlər elementləri ilə  verilməsidir
+b)	mətnin rəqəm simvolları ilə yazılmasıdır
+c)	informasiyanın ixtisarlarla ifadə edilməsidir
+d)	informasiyanın məxfi simvollarla ifadə edilməsidir
+e)	informasiyanın saxlanma üsuludur
+
+55.	 Aşağıda iki kodlaşdırma sxemi verilmişdir. Onları tapın.
+a)	analoq kodlaşdırılması, cədvəl kodlaşdırılması
+b)	yazı kodlaşdırılması, mətn kodlaşdırılması
+c)	rəqəm kodlaşdırılması, qrafiki kodlaşdırılması
+d)	elementar kodlaşdırma, mürəkkəb kodlaşdırma
+e)	simvol kodlaşdırma, məntiqi kodlaşdırma 
+
+56.	 Hansı kodlaşdırma sistemi vardır?
+a)	analoq, cədvəl, rəqəm kodlaşdırma sistemi
+b)	simvol, ədəd, məntiqi kodlaşdırma sistemi
+c)	cədvəl-rəqəm kodlaşdırma sistemi
+d)	cədvəl-simvol kodlaşdırma sistemi 
+e)	sadə-mürəkkəb kodlaşdırma
+
+57.	 Multimedia informasiyaları hansı kod sistemi ilə kodlaşdırılır?
+a)	rəqəm kodlaşdırması
+b)	cədvəl kodlaşdırması
+c)	analoq-cədvəl kodlaşdırması
+d)	analoq kodlaşdırması 
+e)	cədvəl-rəqəm kodlaşdırma
+
+58.	 Rəqəm-analoq kodlaşdırması nədir?
+a)	rəqəm verilənlərinin analoq siqnallarına çevrilməsidir
+b)	rəqəm və analoq verilənlərinin məcmudur
+c)	analoq siqnallarının rəqəm verilənlərə çevrilməsidir
+d)	rəqəm və hərf verilənlərinin məcmudur
+e)	heç biri deyildir
+
+59.	İlk kodlaşdırma sistemini kim ixtira etmişdir?
+a)	F.Bekon
+b)	S.Morze
+c)	V.Bodo
+d)	K.Murrey
+e)	K.Perro
+
+60.	Fayl nədir?
+a)	yaddaş qurğusunun(diskin) adlandırılmış hissəsidir
+b)	xüsusi struktura malik verilənlər yığımıdır
+c)	eyni tipə malik informasiya yığımıdır
+d)	informasiya emalının nəticəsidir 
+e)	istifadə üçün nəzərdə tutulmuş verilənlər toplusudur
+
+61.	Faylın adı MS DOS əməliyyatlar sistemində neçə simvol ola bilər?
+a)	11
+b)	16
+c)	256
+d)	24
+e)	22
+62.	Faylın adı Windows əməliyyatlar sistemində neçə simvol ola bilər?
+a)	256
+b)	250
+c)	255
+d)	244
+e)	222
+63.	Aşağıdakılardan hansı Word mətn faylıdır?
+a)	DOC
+b)	COM
+c)	XLS
+d)	SYS 
+e)	BAS
+64.	 Mətn faylının kodunun MS DOS-dan Windows koduna çevrilməsində nə baş verir?
+a)	simvolların yenidən kodlaşdırılması
+b)	sənədin formatlaşdırılması
+c)	sənədin redaktəsi
+d)	sənədin çapı
+e)	sənədə əlavə edilməsi
+65.	 İnformasiya kəmiyyətinin ən kiçik ölçü vahidi nədir?
+a)	1 bit
+b)	1 bod
+c)	1 bayt
+d)	1 Kbayt 
+e)	1 Mbayt
+66.	 Ən kiçik yaddaş ölçü vahidi hansıdır?
+a)	bayt
+b)	kod
+c)	bit
+d)	maşın sözü
+e)	MİPS
+
+
+67.	 «İnformatika» sözündə neçə bit vardır?
+a)	88
+b)	44
+c)	11
+d)	1
+e)	22
+68.	Bit nədir?
+a) informasiyanın minimal vahididir
+b) məntiqi elementdir
+c) proqramlaşdırma dilinin konstantıdır
+d) alqoritm elementidir
+e) informasiyanın ötürülmə sürətidir
+69.	 1Kbayt nəyə bərabərdir?
+a) 1024 bayta
+b) 1000 bayta
+c) 1000 bit
+d) 1024 bitə
+e) 1024 Mbayta
+70.	 Bir hərfi kodlaşdırmaq üçün neçə bit informasiya lazımdır?
+a) 8 bit
+b) 2 bit
+c) 16 bit
+d) 1 bit
+e) 4 bit
+71.	 «İnformasiya texnologiyaları» sözündə neçə bayt vardır?
+a) 27 bayt
+b) 192 bayt
+c) 24 bayt
+d) 25 bayt
+e) 14 bayt
+72.	1 Kbayt neçə baytdır?
+a) 210
+b) 220
+c) 230
+d) 213
+e) 215
+73.	1 Mbayt neçə bitdir?
+a) 223
+b) 215
+c) 217
+d) 240
+e) 230
+74.	 1 Qbayt neçə bitdir?
+a) 233
+b) 230
+c) 215
+d) 220
+e) 240
+75.	İlk sadə mexaniki hesablama maşın kim tərəfindən hazırlanmışdır?
+a ) Vilhelm Şikkard
+b) Q.V.Leybnis
+c) Ç.Bebbic
+d) J.Bul
+e) R.Xartli
+76.	 İngilis sözü olan «kompüter»in ilkin mənası nədir?
+a) elektron aparat
+b) teleskop növü
+c) elektron şüa borusu
+d) hesablama aparan insan
+e) mexaniki qurğudur
+77.	Ç.Bebbicin maşını, müasir kompüter və insan beyni arasında ümumi emal xassəsi 
+ nədir?
+a) ədədi informasiyaların emalı
+b) mətni informasiyaların emalı
+c) səs informasiyalarının emalı
+d) estetiki informasiyaların emalı
+e) qrafiki təsvirlərin emalı
+78.	 Dörd hesab, həmçinin qüvvətə yüksəltmə və kvadrat kökalma əməllərini yerinə yetirən hesablayıcı maşınını ilk dəfə kim düzəltmişdir?
+a ) Q.V.Leybnis
+b) Vilhelm Şikkard
+c) Ç.Bebbic
+d) J.Bul
+e) R.Xartli
+79.	 İkilik say sistemini ilk dəfə kim təklif etmişdir?
+a) Q.V.Leybnis
+b) Blez Paskal
+c) Ç.Bebbic
+d) J.Bul
+e) Vilhelm Şikkard
+80.	 İlk universal hesablama maşınını kim ixtira etmişdir?
+a) Ç.Bebbic
+b) J.Bul
+c) Horbert Viner
+d) Con fon Neyman
+e) R.Xartli
+81.	Hesablama maşını üçün ilk proqramı kim yazmışdır?
+a) Ada Lavleys
+b) Ç.Bebbic
+c) Hovard Ayken
+d) Pol Allen
+e) K.Şennon
+82.	 Alqoritm nəzəriyyəsi ilk dəfə kimin işində verilmişdir?
+a) Ç.Bebbicin
+b) B.Paskalın
+c) S.A.Lebedevin
+d) Alan Tyurinqin
+e) Konrad Tsuze
+83.	 EHM-in müasir arxitekturasını ilk dəfə kim təklif etmişdir?
+a) Con fon Neyman
+b) Corj Bul
+c) Ada Lavleys
+d) Norbert Viner
+e) Con Moçli 
+84.	 İlk EHM hansı ildə yaradılmışdır?
+a) 1946-cı ildə
+b) 1923-cü ildə
+c) 1949-cu ildə
+d) 1951-ci ildə
+e) 1945-ci ildə
+85.	İlk elektron hesablama maşını hansı ölkədə yaradılıb?
+a) ABŞ
+b) SSRİ
+c) FRANSA
+d) ALMANİYA
+e) YAPONİYA
+86.	İlk EHM necə adlanırdı?
+a) ENİAK
+b) BESM
+c) Minsk
+d) İBM
+e) Strela
+87.	 Rəqəm hesablama maşınının əsas prinsipləri kim tərəfindən işlənmişdir?
+a) Con fon Neyman
+b) Q.V.Leybnis
+c) Ç.Bebbic
+d) Blez Paskal
+e) K.Şennon
+88.	 I nəsil EHM-lərin element bazası nədən ibarət olmuşdur?
+a elektron-vakuum lampalarından
+b) ) tranzistorlardan
+c) dişli çarxlardan
+d) reledən
+e) diodlardan
+89.	II nəsil EHM-lərin element bazası nədən təşkil edilmişdir? 
+a) yarımkeçiricilərdən
+b) elektron lampalardan
+c) inteqral sxemlərdən
+d) böyük inteqral sxemlərdən (BİS)
+e) reledən
+90.	İlk proqramlar EHM-lərin hansı nəslində meydana çıxmışdır?
+a) II nəslində
+b) I nəslində
+c) III nəslində
+d) IV nəslində
+e) V nəslində
+91.	İlk əməliyyat sistemləri ilk dəfə hansı nəsil EHM-lərdə yaradılmışdır?
+a) II nəsildə
+b) I nəsildə
+c) III nəsildə
+d) IV nəsildə
+e) V nəslində
+92.	 III nəsil EHM-lərin element bazası nədir?
+a) inteqral sxemlər 
+b) çox böyük inteqral sxemlər (SBİS)
+c) böyük inteqral mikrosxemlər
+d) tranzistorlar
+e) dişli çarxlardan
+93.	IV nəsil EHM-lərin əsas element bazası nədir?
+a) böyük inteqral sxemlər 
+b) yarımkeçiricilər
+c) elektron lampalar
+d) inteqral sxemlər 
+e) reledən
+94.	Keçmiş SSRİ-də ilk elektron hesablama maşını hansı rus alimin rəhbərliyi ilə
+             yaradılıb?
+a) Lebedev S.A.
+b) Keldiş M. V.
+c) Lavrentyev M.A.
+d) Antonov V.S.
+e) Burkov B.R.
+95.	Böyük inteqral sxem nədir?
+a) onlarla, yüzlərlə məntiqi element yerləşən kremni kristalıdır
+b) bir platada yerləşən tranzistorlardır
+c) EHM üçün proqram dəstidir
+d) müxtəlif funksiyaları yerinə yetirən lampalar dəstidir
+e) elektron lampalar yığımıdır
+96.	 Kompüterlərin arxitekturası dedikdə nə başa düşülür?
+a) Kompüterin layihələndirilməsi, qurulması və proqram təminatı
+b) Blok sistemin layihələndirilməsi
+c) Aparat vasitələrinin layihələndirilməsi 
+d) Kompüterin proqram təminatı
+e) Perifery qurğularının layihələndirilməsi
+97.	 ENİAC kompüteri kimlər tərəfindən yaradılıb?
+a) C.Moucli, P.Ekkert 
+b) Ç.Bebbic, P.Ekkert 
+c) C.Moucli, U.Şokli 
+d) U.Şokli, P.Ekkert
+e) U.Şokli, P.Ekkert
+98.	 Çox prosessorlu elektron-hesablama sistemi hansıdir?
+a) superkompüter 
+b) meynfreymlər 
+c) mini EHM-lər
+d) fərdi kompüter
+e) stolüstü kompüter
+99.	 Superkompüterin ixtiraçısı kimdir?
+a) S.Krey	
+b) A.Turinq	
+c) E.Post
+                  d) K.Zuse	
+e) S.Lebedev
+100.	Kompüter informasiyanı hansı formada emal edir?
+a) kodlaşdırılmış formada
+b) mətni formada
+c) məntiqi formada
+d) söz formasında
+e) rəqəm formasında
+101.	Neçə tip say sistemi vardır?
+a) mövqeli və mövqesiz
+b) böyük və kiçik
+c) şərti və şərtsiz
+d) ardıcıl və paralel
+e) rəqəm və hərf
+102.	Mövqeli say sistemlərini tapın.
+a) ikilik, səkkizlik
+b) onaltılıq, iyirmilik
+c) onluq, yüzlük
+d) ikilik, beşlik
+e) onluq, altılıq
+103.	Onaltılıq say sistemində hansı hərflərdən istifadə olunur?
+a) A, B, C, D, E, F
+b) A, K, S, D, E, X
+c) A, B, S, U, K, M
+d) A, K, X, M, K, U
+e) A, S, Z, R, Y, L
+104.	Kompüterin tərkib hissələri hansı anlayışla ifadə edilir?
+a) konfiqurasiya
+b) qovşaqlar
+c) aparatlar
+d) konstruksiya
+e) elementlər
+105.	Fərdi kompüterin hansı konfiqurasiyaları vardır?
+a) aparat və proqram
+b) sistem və texniki
+c) texnoloji və tətbiqi
+d) əsas və əlavə
+e) sistem və texnoloji
+106.	Fərdi kompüterin əsas qurğuları hansılardır?
+a) sistem bloku, monitor, klaviatura, mouse
+b) sistem bloku, BİOS, printer, lazer diski
+c) monitor, plotter, prosessor, SD-ROM
+d) klaviatura, optik disk, maqnit lenti, strimmer
+e) prosessor, əməli yaddaş qurğusu, şinlər, portlar
+107.	Kompüterdə gedən bütün hesabi və məntiqi əməliyyatları yerinə yetirən və kompüterin digər hissələrinin işini idarə edən qurğu necə adlanır?
+a) prosessor
+b) klaviatura
+c) monitor
+d) registr
+e) controller
+
+108.	Prosessor nədir?
+a) mikrosxemdir
+b) hesablayıcı qurğudur
+c) ötürücü qurğudur
+d) axtarış qurğusudur
+e) çıxış qurğusudur
+109.	Mikroprosessorun vəzifəsi nədir?
+a) daxil edilmiş məlumatları emal etmək
+b) çıxış məlumatlarını çap etmək
+c) verilənləri daxil etmək
+d) kompüteri şəbəkəyə qoşmaq
+e) heç biri
+110.	PENTİUM tipli kompüterlərdə hansı tip prosessorlardan istifadə edilir?
+a) İNTEL- prosessorları
+b) RİSC - prosessorları
+c) CDSC - prosessorları
+d) CLSC - prosessorları
+e) heç birindən
+111.	Prosessorun işçi gərginliyini nə təmin edir?
+a) ana plata
+b) drayverlər
+c) kompüter
+d) reqistr
+e) modem
+112.	Takt tezliyi nədir?
+a)	1saniyə ərzində kompüterdə yerinə yetirilən əməliyyatların sayı 
+b)	1saat ərzində kompüterdə yerinə yetirilən əməliyyatların sayı
+c)	1saniyə ərzində yaddaşa verilən əməliyyatların sayı
+d)	1dəqiqə ərzində kompüterdə yerinə yetirilən əməliyyatların sayı
+e)	1dəqiqə ərzində yaddaşa verilən əməliyyatların sayı
+113.	Prosessor hansı hissələrdən ibarətdir?
+a) Hesab-məntiq qurğusu, idarəetmə qurğusu
+b) Hesab-məntiq qurğusu, idarəetmə qurğusu, daxili yaddaş
+c) Hesab-məntiq qurğusu, giriş-çıxış qurğusu, idarəetmə qurğusu
+d) Hesab qurğusu, məntiq qurğusu, idarəetmə qurğusu
+e) Hesab-məntiq qurğusu, idarəetmə qurğusu, daimi yaddaş
+114.	Mikroprosessor informasiyanı hansı say sistemində emal edir?
+a) ikilik say sistemində
+b) səkkizlik say sistemində
+c) onaltılıq say sistemində
+d) onluq say sistemində
+e) iyirmilik say sistemində
+115.	Aşağıdakılardan hansılar periferiya qurğularıdır?
+a)	skaner, plotter, printer, veb kamera, strimmer
+b)	klaviatura, CD-ROM, plotter, skaner, strimmer
+c)	CMOS, şinlər, portlar, kontrollerlər, modemlər
+d)	BİOS, plotter, DVD, monitor, MOUSE
+e)	daimi yaddaş qurğusu, çipset, printer, skaner, plotter
+116.	Informasiyanı daxil edən qurğu nədir?
+a)  klaviatura
+b) skaner, plotter 
+c) printer, klaviatura	
+d) monitor 
+e) plotter
+
+117.	Standart klaviatura neçə tip klavişdən (düymədən) ibarətdir?
+a) 4
+b) 5
+c) 2
+d) 3
+e) 6
+118.	Funksional klaviş qrupunu tapın.
+a) F1-F12
+b) F2-F21
+c) F15-F25
+d) F30-F42
+e) F4-F16
+119.	Aşağıdakı hansı bənddə funksional düymələr səhv verilib?
+a) F1,F8,F13
+b) F1,F3,F12
+c) F3,F6,F8
+d) F1,F9,F11
+e) F8,F9,F10
+120.	Kompüterdə həmişə böyük hərfləri yığmaq üçün klaviaturada hansı düymədən    istifadə olunur?
+a) Caps Lock
+b) Home
+c) Del
+d) Esc
+e) Ctrl
+121.	Klaviaturda «Caps Lock» düyməsi nəyi ifadə edir?
+a) baş hərfləri yazmaq
+b) səhv yazılmış simvolu silmək
+c) mətndə abzas açmaq
+d) sənədin sərlövhəsini çap etmək
+e) kursoru mətnin əvvəlinə yerləşdirmək
+122.	Kompüter söndürüldükdən sonra informasiya hansı yaddaşdan silinir?
+a) əməli yaddaşdan
+b) xarici yaddaşdan
+c) elastik disk yaddaşından
+d) sərt disk yaddaşından
+e) daimi yaddaşdan
+123.	Kompüter söndürüldükdən sonra informasiya hansı yaddaşdan silinmir?
+a) daimi yaddaşdan
+b) əməli yaddaşdan
+c) müvəqqəti yaddaşdan 
+d) yuksək surətli yaddaşdan
+e) heç birindən
+124.	Aşağıdakılardan hansıları mexaniki hesablama alətləridir?
+a) Kalkulyator, Fərq maşını, Abak
+b) Abak, Loqarifmik xətkeş, Fərq maşını
+c) Kilometr daşları, Kompüter. Kalkulyator
+d) Kompüter, Loqarifmik xətkeş, Abak
+e) Kompüter, Kalkulyator, Fərq maşını
+125.	Kompüterdəki nəticəni xaric etmək üçün hansı qurğudan istifadə olunur?
+a) monitor (displey)
+b) prosessor
+c) hesab-məntiq qurğusu
+d) əməli yaddaş qurğusu
+e) daimi yaddaş qurğusu
+126.	Monitorun əsas təyinatı nədir?
+a) verilənlərin vizual təqdimatı
+b) verilənlərin emalı
+c) verilənlərin saxlanması
+d) verilənlərin ötürülməsi
+e) verilənlərin axtarılması
+127.	Monitorların hansı növləri mövcuddur?
+a) elektron-süa borulu, LCD, plazma 
+b) LCD, plazma, tranzistor
+c) elektron-süa borulu, LCD, inteqral sxem
+d) elektron-süa borulu, plazma, böyük inteqral sxem
+e) LCD, inteqral sxem, plazma
+128.	Mouse qurğusu quruluşuna görə hansı növlərə bölünür?
+a) mexaniki, optomexaniki və optiki
+b) avtomatik, optomexaniki
+c) mexaniki, avtomatik
+d) optiki, avtomatik
+            e) heç biri
+129.	Aşağıdakı qurğulardan hansı xarici ğurğudur?
+a) printer
+b) əməli yaddaş
+c) prosessor
+d) daimi yaddaş
+e) hesab-məntiq qurğusu
+130.	Printer nədir?
+a) informasiyanı kağıza çap edən qurğudur
+b) informasiyanı yaddaşa daxil edən qurğudur
+c) informasiyanı çapdan sonra saxlayan qurğudur
+d) informasiyanı ötürən qurğudur
+e) mətni yadda saxlayan qurğudur
+131.	Lazer printerində təsviri almaq üçün hansı prinsipdən istifadə edilir?
+a) elektroqrafik
+b) fotoqrafik
+c) termoqrafik
+d) optik
+e) elektrik
+132.	Aşağıda printerlərin iki tipi verilir. Onları tapın.
+a) şırnaqlı printerlər, lazer printerləri
+b) termoprinterlər, elektroprinterlər 
+c) qrafiki printerlər, fotoqrafik printerlər
+d) mexaniki printerlər, avtomatik printerlər
+e) elektriki printerlər, mexaniki printerlər printerlər
+133.	Keş yaddaş nədir?
+a)	əməli yaddaş ilə mikroprosessor arasında informasiya mübadiləsinin yüksəldilməsi məqsədilə istifadə edilən ifrat sürətli yaddaş qurğusudur
+b)	 xarici yaddaş qurğusudur
+c)	fərdi kompüterlərdə istifadə edilən və periferiya qurğuları ilə informasiya mübadiləsini təmin edən yaddaş qurğusudur
+d)	informasiya emalını tənzimləyən və gərginlikdən asılı olmayan yaddaş qurğusudur
+e)	iri həcmli verilənlərin emalı prosesini sürətləndirən xüsusi hallarda işə qoşulan yaddaş qurğusudur
+134.	Kompüterin çıxış qurğularına hansılar aiddir?
+a) printer, monitor, plotter, səsgücləndirici
+b) monitor, klaviatura, printer, maus
+c) klaviatura, mikroprosessor, monitor, skaner
+d) skaner, maus, mikrofon, monitor
+e) mikrofon, klaviatura, maus, skaner
+
+135.	CD və DVD disklərinin əsas fərqləri nələrdir?
+a) disk həcmlərində 
+b) disk qalınlıqlannda	
+c) disklərin diametrində	
+d) hər ikisi eynidir
+e) rənglərində
+136.	Aşağıdakılardan hansı kompüterin əsas qurğusu deyil?
+a) modem 
+b) klaviatura
+c) monitor
+d) MOUSE
+e)  sistem bloku
+137.	Qurğu drayverləri nədir?
+a) konkret qurğularla qarşılıqlı əlaqəni təmin edən proqramlardır
+b) verilənləri emal etmək üçün proqramlardır
+c) qurğuları istifadə etmək üçün proqramlardır 
+d) sistem səviyyəsində proqram təminatıdır
+e) informasiyanın saxlanması üçün proqramlardır
+138.	Bunlardan hansı modem tipinə aid deyil?
+a) elektron modem
+b) radio-modem
+c) xarici modem
+d) faks-modem
+e) daxili modem
+139.	Skanerin əsas funksiyası nədir?
+a) qrafiki informasiyaları kompüterə daxil etmək
+b) əlyazı informasiyaları kompüterə daxil etmək
+c) informasiyanın surətini çıxarmaq
+d) mətnləri çap etmək
+e)  informasiyanı emal etmək
+140.	Kompüter hansı prosesdə virusa yoluxa bilər?
+a) fayllarla iş zamanı
+b) printerdə çap zamanı
+c) disketin formatlaşdırılmasında
+d) kompüter işə salınarkən
+e) kompüterə proqram yuklədikdə
+141.	Kompüterdə hansı sənədlər virusa yoluxa bilər? 
+a) proqram və sənədlər
+b) qrafik fayllar
+c) video fayllar
+d) səs faylları
+e) heç biri
+142.	Alqoritm hansı alimin adı ilə bağlıdır?
+a) əl-Xarəzminin
+b) əl-Fərabinin
+c) A.Turinqin
+d) F.Bekonun
+e) S.Voznyakın
+143.	Aşağıdakılardan hansılar alqoritmlərin əsas xassələridir?
+a)	müəyyənlik, diskretlik, nəticəvilik, kütləvilik
+b)	sərbəstlik, aktivlik, kompaktlıq, səlislik
+c)	bölünməzlik, səlislik, aydınlıq, dəqiqlik
+d)	tamlıq, əhatəlilik, sadəlik, məntiqilik
+e)	mücərrədlik, liberallıq, sadəlik, adekvatlıq
+144.	Alqoritmin növləri hansılardır?
+a) xətti, budaqlanan, dövri
+b) xətti, budaqlanan
+c) sadə, xətti
+d) heç biri
+e) sadə, mürəkkəb 
+145.	Alqoritmin verilmə üsulları hansılardır?
+a) nəqli, qrafik, proqram
+b) düsturla, sxemlə, adi yazılışla
+c) simvollarla, kodlarla, funksiyalarla
+d) cədvəllə, düsturla, kodlarla
+e) cədvəllə, analitik, qrafik
+146.	Aşağıdakılardan hansı alqoritmin növlərinə aid deyil?
+a) nizami strukturalı
+b) dövrü strukturalı
+ c) xətti strukturalı
+d) budaqlanan strukturalı
+e) qarışıq strukturalı
+
+147.	Aşağıdakı sənədlərin hansı alqoritmdir?
+a) dərs cədvəli
+b) bankdan pul almaq üçün təlimat
+c) texniki təhlükəsizlik qaydaları
+d) maaş cədvəli
+e) iş qrafiri                         
+148.	Həftəlik dərs cədvəli hansı növ alqoritmə aiddir?
+  a) dövri
+  b) xətti
+  c) budaqlanan
+  d) xətti, budaqlanan
+  e) qeyri-xətti
+149.	Alqoritmi nə ilə təsvir etmək olar?(3)
+a) əmrlərlə, operatorlarla
+b) sözlərlə, operatorlarla
+c) şəkillərlə, misallarla
+d) məsələ və düsturlarla
+e) şəkillərlə
+
+150.	Gün ərzində marşrut avtobuslarının hərəkəti hansı növ alqoritmə aiddir?
+a) dövri 
+b) budaqlanan 
+c) xətti
+d) qeyri-xətti
+                e) heç birinə
+151.	Hansı alqoritmlər yazıldıqları ardıcıllıqla bir dəfə yerinə yetirilir?
+a) xətti
+b) budaqlanan
+c) dövri
+d) budaqlanan, dövri
+e) xətti, dövri
+152.	Alqoritmin hansı təsvir üsulları vardır?
+a) təbii dildə, qrafiki
+b) şəkillə, koordinat sistemlə
+c) qrafiklə, şəkillə
+d) rəqəmlərlə
+e) hərflərlə
+	           
+153.	Kompüterdə məsələnin həllinin birinci mərhələsi hansıdır?
+a) məsələnin qoyuluşu
+b) həll alqoritminin yaradılması
+c) verilənlərin strukturunun təyini
+d) problemin kompüter dilinə çevrilməsi və sazlanması
+e) məsələnin həll proqramının tərtibi
+154.	Kompüterdə məsələnin həllinin ikinci mərhələsi hansıdır?
+a) məsələnin riyazi qoyuluşu
+b) məsələnin həll alqoritminin və blok-sxeminin işlənməsi
+c) məsələnin həll proqramının tərtibi
+d) proqramın fərdi  kompüterdə sazlanması
+e) fərdi  kompüterdə nəticələrin alınması
+155.	Kompüterdə məsələnin həllinin üçüncü mərhələsi hansıdır?
+a) məsələnin həll alqoritminin və blok-sxeminin işlənməsi
+b) məsələnin riyazi qoyuluşu
+c) məsələnin həll proqramının tərtibi
+d) proqramın fərdi  kompüterdə sazlanması
+e) fərdi  kompüterdə nəticələrin alınması
+156.	Kompüterdə məsələnin həllinin dördüncü mərhələsi hansıdır?
+a) məsələnin həll proqramının tərtibi
+b) məsələnin riyazi qoyuluşu
+c) fərdi  kompüterdə nəticələrin alınması
+d) proqramın fərdi  kompüterdə sazlanması
+e) məsələnin həll alqoritminin və blok-sxeminin işlənməsi
+157.	Kompüterdə məsələnin həllinin beşinci mərhələsi hansıdır?
+a) proqramın fərdi  kompüterdə sazlanması
+b) məsələnin riyazi qoyuluşu
+c) fərdi  kompüterdə nəticələrin alınması
+d) məsələnin həll proqramının tərtibi
+e) məsələnin həll alqoritminin və blok-sxeminin işlənməsi
+158.	Kompüterdə məsələnin həllinin altıncı mərhələsi hansıdır?
+a) fərdi  kompüterdə nəticələrin alınması
+b) proqramın fərdi  kompüterdə sazlanması
+c) məsələnin riyazi qoyuluşu
+d) məsələnin həll proqramının tərtibi
+e) məsələnin həll alqoritminin və blok-sxeminin işlənməsi
+159.	Aşağidakılardan hansı prosedur proqramlaşdırma üslublu dildır?
+a) Turbo Pascal dili
+b) LİSP dili
+c) PROLOG dili
+d) Object Pascal dili 
+e) UNİX dili
+160.	Alqoritm hansı fənnin əsas anlayışıdır?
+a) riyaziyyatın
+b) mexanikanın
+c) fizikanın
+d) kimyanın
+e) texnikanın
+161.	İlk dəfə fləş-yaddaş neçənci ildə ixtira edilib?
+a) 1984
+b) 1988
+c) 1990
+d) 1982
+e) 1980
+
+162.	Müasir kompüterlərin proqram təminatına aid olan proqramların hansı kateqoriyaları mövcuddur?
+a)	sistem proqramları, rezident proqramlar, qeyri-rezident proqramlar
+b)	əməliyyat sistemləri, rezident proqramlar, tətbiqi proqramlar
+c)	şəbəkə sistemləri, tətbiqi proqramlar, proqramlaşdırma dilləri
+d)	sistem proqramları, proqram örtükləri, instrumental proqramlar
+e)	tətbiqi proqramlar, adi proqramlar, sistem proqramları
+163.	Aşağıdakı fikirlərdən hansı düzdür?
+a)	translyator proqramlar kompleksi olub proqramlaşdırma dilində yazılan proqramı yerinə yetirilmədən əvvəl maşın dilinə çevirir
+b)	translyator matrislərin kompüterdə transportirə edilməsini yerinə yetirən xüsusi tərtib edilmiş proqramdır
+c)	translyator mətnlərin bir dildən digərinə tərcüməsi proqramıdır
+d)	translyator bir sistemdən digərinə keçidi yerinə yetirən proqram vasitəsidir
+e)	proqramlaşdırma dilində tərtib olunmuş proqramın addım-addım yerinə yetirilməsini (trassirovkasını) yerinə yetirən xüsusi rejimdir
+164.	Aşağıdakılardan hansılar tətbiqi proqramların növləridir?
+a)	tətbiqi proqramlar paketi, standart proqramlar kitabxanası
+b)	tətbiqi proqramlar paketi, xidməti proqramlar
+c)	əməliyyatlar sistemləri, drayverlər və utilitlər
+d)	standart proqramlar, alqoritmik dildə tərtib edilmiş proqramlar
+e)	istifadəçi proqramları, şəbəkə proqramları
+165.	Müasir EHM-larında istifadə olunan proqramlar funksional imkanlarına görə hansı qruplara bölünürlər?
+a)	sistem proqramları, proqramlaşdırma sistemləri və ya instrumental   proqramlar, tətbiqi proqramlar
+b)	sistem proqramları, şəbəkə proqramları, xidməti proqramlar
+c)	proqramlaşdırma sistemləri və instrumental proqramlar, şəbəkə proqramları, standart proqramlar kitabxanası
+d)	rezident proqramlar, tətbiqi proqramlar, drayverlər
+e)	proqram örtükləri, utilitlər, idarəedici proqramlar
+166.	İlkin proqramı kompüter dilinə çevirən proqram necə adlanır?
+a)	translyator
+b)	utilit
+c)	kompilyator
+d)	regenerator
+e)	kommutator 
+167.	Proqramın sazlanması nə deməkdir?
+a)	məntiqi səhvlərin aşkarlanıb aradan qaldırılması
+b)	proqramda sintaktik səhvlərin aşkarlanması
+c)	proqramda morfoloji səhvlərin aşkarlanması
+d)	proqramın təlimatının yoxlanması
+e)	proqramın yenidən yüklənməsi
+168.	Proqram təminatı nədir?
+a)	verilənləri emal etmək üçün proqramların məcmudur
+b)	proqramların tətbiqi üçün metod və vasitələrdir
+c)	kompüterdə tətbiqi proqramların məcmudur
+d)	verilənləri ötürmək üçün tətbiq olunan proqramlardır
+e)	informasiyanın daxil üçün proqramların məcmudur
+169.	Sistem proqram təminatı nə üçündür?
+a)	kompüterin və kompüter şəbəkələrinin işini təmin etmək üçündür
+b)	kompüter şəbəkələrini əlaqələndirmək üçündür
+c)	funksional məsələləri hesablama sistemində həll etmək üçündür
+d)	predmet sahələrində funksional məsələləri həll etmək üçündür
+e)	kompüteri işə salmaq üçündür
+170.	İnformasiyanın daxiletmə-xaricetmə prosesini avtomatlaşdıran hansı         proqramlardır?
+a)	əməliyyat sistemləri
+b)	servis proqramları
+c)	texniki xidmət proqramları
+d)	əməliyyat mühiti proqramları
+e)	kodlaşdırma proqramlar
+
+171.	Aşağıdakılardan hansıları əməliyyat sistemləridir?
+a)	UNIX, Windows, OS/2, LUNİX
+b)	Windows, Word, Paint, Excel
+c)	MS-DOS, Windows, Macintosh, Word, LUNİX
+d)	LUNİX, Access, MS-DOS, Norton Commander
+e)	UNIX, CorelDraw, Paint, MS-DOS
+
+172.	Əməliyyatlar sistemləri yerinə yetirdikləri funksiyalara görə bölündükləri qruplar aşağıdakılardan hansılardır?
+a)	birməsələli əməliyyatlar sistemləri, çoxməsələli əməliyyatlar sistemləri, şəbəkə əməliyyatlar sistemləri
+b)	vahid quruluşlu əməliyyatlar sistemləri, əlaqəli əməliyyatlar sistemləri, mürəkkəb strukturlu əməliyyatlar sistemləri
+c)	sadə əməliyyatlar sistemləri, mürəkkəb əməliyyatlar sistemləri, inteqrasiya olunmuş əməliyyatlar sistemləri
+d)	birməsələli əməliyyatlar sistemləri, inteqrasiya olunmuş əməliyyatlar sistemləri, mürəkkəb strukturlu əməliyyatlar sistemləri
+e)	sadə əməliyyatlar sistemləri, çoxməsələli əməliyyatlar sistemləri, şəbəkə əməliyyatlar sistemlər
+173.	Bunlardan hansı birməsələli əməliyyat sistemidir?
+a)	DOS
+b)	UNIX
+c)	Windows NT
+d)	Norton
+e)	LUNİX
+174.	Bunlardan hansı şəbəkə əməliyyat sistemidir?
+a)	UNİX
+b)	OS/2
+c)	Windows XP
+d)	Norton
+e)	Windows 2000
+175.	Bunlardan hansı xidməti (servis) proqram deyil?
+a)	sistem proqramları
+b)	utilitlər
+c)	antivirus proqramları
+d)	örtük proqramlar
+e)	arxivləşdirmə proqramları
+176.	Aşağıdakılardan hansılar Windows-un əlavələridir?
+a)	Paint, WordPad, kalkulyator, bloknot, ünvanlar kitabı
+b)	Bloknot, Corel Draw, FrontPage, Groove, OneNote
+c)	Total Commander, Acrobat Reader, MatLab, VisBroker, SPSS
+d)	Promt, Adobe Acrobat, Fine Reader, Photoshop, Maple
+e)	Word, Excel, Access, Publisher, İnfoPath  
+177.	Nəşriyyat sistemləri nələrin imkanlarını özlərində birləşdirir?
+a)	mətn və qrafiki redaktorların
+b)	ofis sistemlərinin
+c)	elektron cədvəllərin və məlumat bazalarının
+d)	inteqrasiya edilmiş paketlərin
+e)	heç birinin
+178.	Əməliyyat sistemləri hansı funksiyaları yerinə yetirir?
+a)	istifadəçi ilə dialoqu təşkil edir, aparatları və kompüter resurslarını idarə edir
+b)	giriş-çıxış qurğularını işə qoşur
+c)	kompüterlə periferiya qurğuları arasında verilənlərin mübadiləsini təşkil edir
+d)	informasiyanın təşkilini və mühafizəsini təmin edir
+e)	kompüteri işə salır
+
+
+179.	BİOS harada yerləşir?
+a)	vinçesterdə
+b)	fəal yaddaş qurğusunda
+c)	CD-ROM-da
+d)	xarici yaddaş qurğusunda
+e)	diskdə
+180.	BİOS nədir?
+a)	giriş-çıxış baza elementidir
+b)	proqramlaşdırma dilidir
+c)	oyun proqramıdır
+d)	əməliyyat sisteminin əmr dilidir
+e)	musiqi proqramıdır 
+181.	Ləğv edilmiş obyektlər müvəqqəti olaraq düşən qovluq necə adlanır?
+a)	Корзина
+b)	Портфель
+c)	Блокнот
+d)	Мои документы
+e)	Панел управления
+182.	Qurğu drayveri nədir?(3)
+a)	sistem səviyyəsində qurğunu idarə edən proqramdır
+b)	kompüterin yaddaşını yükləyən proqramdır
+c)	qarşıya qoyulmuş məsələni həll edən proqramdır
+d)	əməliyyat sisteminin proqram kompleksidir
+e)	idarəedici qurğudur
+183.	Windows əməliyyat sistemi nələrdən ibarətdir?
+a)	sistem və xüsusi proqramlar kompleksindən
+b)	əməliyyat sisteminin əlavələrindən
+c)	istifadəçi interfeysindən
+d)	aparat interfeysindən
+e)	əməliyyat sisteminin xüsusi proqramlarından
+184.	Müxtəlif növ proqram təminatı arasında əlaqə vasitələri nə adlanır?
+a)	proqram interfeysi
+b)	istifadəçi interfeysi
+c)	aparat interfeysi
+d)	aparat-proqram interfeysi
+e)	istifadəçi-aparat interfeysi
+185.	Windows-un qrafiki interfeysi nədən ibarətdir?
+a)	pəncərələrdən
+b)	çərçivələrdən
+c)	verilənlərdən
+d)	mətnlərdən
+e)	şəkillərdən
+186.	Qovluq nələrdən təşkil edilir?
+a)	fayllardan
+b)	obyektlərdən
+c)	sözlərdən
+d)	ifadələrdən və cümlələrdən
+e)	qrafiklərdən
+187.	Windows pəncərəsində nələr təsvir edilir?
+a)	proqram, sənəd və məlumat
+b)	mətn, cümlə, yaxud ifadələr
+c)	tətbiqi proqramlar və yarlıklar (nişanlar)
+d)	təsvirlər, səslər, sözlər
+e)	mətnlər, şəkillər, qrafiklər
+
+
+188.	Kataloqlar və qovluqlar hansı məqsədlə yaradılır?
+a)	fayllarla işləməni asanlaşdırmaq məqsədilə
+b)	informasiya kodlaşdırılmasını asanlaşdırmaq məqsədilə
+c)	informasiya mübadiləsini sürətləndirmək məqsədilə
+d)	informasiya emalında yeni texnologiyaların tətbiqi məqsədilə
+e)	faylların yaddaşda az yer tutması məqsədilə
+
+189.	Proqramyönlü sistemlərdə istifadə edilən proqramlaşdırma dilləri ümumilikdə necə adlanır?
+a) yüksək səviyyəli dillər
+b) alqoritmik dillər
+c) prosedur dilləri
+d) direktiv dillər
+e) yüksək səviyyəli dillər
+190.	Transltator nə üçündür?
+a) proqramlaşdırma dillərində yazılmış proqramları kompüter dilinə çevirən proqramlardır
+b) proqramlaşdırma dillərində yazılmış proqramları oxuyan proqramlardır 
+c) proqramlaşdırma dillərində yazılmış proqramları emal edən proqramlardır 
+d) proqramlaşdırma dillərində yazılmış proqramları yaddaşda saxlayan proqramlardır 
+e) heç biri deyil
+191.	UNİX-in ən üstün cəhəti nədir
+a) müxtəlif kompüterlərdə istifadə mümkünlüyü
+b) lokal şəbəkədə işləmək
+c) qlobal şəbəkədə işləmək 
+d) məntiqi-informasiya proseslərinin
+e) statistik məsələlərin
+192.	Tətbiqi proqram paketləri nədir?
+a) müəyyən sinif məsələləri həll etmək üçün kompleks proqramlardır
+b) söz və təsvirlərin kompüterdə emalını təmin edən proqram kompleksidir
+c) simvol, sətir və mətnin yerləşdirilməsini təmin edən proqram kompleksidir
+d) söz və ifadələrin emalını təmin edən proqram kompleksidir
+e) söz və ifadələrin əvəz edilməsini təmin edən proqram kompleksidir
+193.	Verilənlər bazasının hansı modelləri mövcuddur?
+a)	ierarxik, şəbəkə, relyason
+b)	sadələşdirilmiş, seçilmiş, qarışıq
+c)	ilkin, avtomatlaşdırılmış, məntiqi
+d)	əlaqəli, müstəqil, şəbəkə
+e)	sistemli, inteqrasiya olunmuş, müstəqil
+194.	MS Access verilənlər bazasını idarəetmə sisteminin əsas obyektləri hansılardır?
+a)	cədvəl, forma, sorğu, hesabat, səhifə, makros, modul
+b)	forma, yazı, sorğu, hesabat, səhifə, makros, modul
+c)	verilənlər, düsturlar, seçmə qaydaları, cədvəl, sorğu, forma
+d)	sahə, cədvəl, xana, verilənlər, obyektlər, tiplər, açar sözlər
+e)	cədvəl, səhifə, səhə, model, sorğu, makros, hesabat
+195.	Əlaqələndirilmiş fayllar sistemi necə adlanır?
+a)	verilənlər bazası
+b)	fayllar siyahısı
+c)	metaverilənlər
+d)	fayllar qrupu
+e)	əmrlər siyahısı
+196.	Hazırda daha çox hansı VBİS modeli istifadə edilir?
+a)	relasion
+b)	şəbəkə
+c)	iyerarxik
+d)	bütün modellər
+e)	heç biri
+197.	Hazırda daha geniş istifadə edilən Access VBİS-i hansı modelə aiddir?
+a)	relasion
+b)	şəbəkə
+c)	iyerarxik
+d)	problem yönümlü
+e)	bütün modellər
+198.	MS Access VBİS-nə nəzərən verilənlər bazasının obyektlərinin sayı neçədir?
+a)	7
+b)	5
+c)	6
+d)	8
+e)	4
+199.	MS Access-də hesabatların əsas təyinatı nədir?
+a)	verilənlərin çapa verijməsi
+b)	verilənlərin ekrana çıxarılması
+c)	verilənlərin emalı
+d)	verilənlərin saxlanması
+e)	verilənlərin axtarışı
+
+200.	Bunlardan hansı MS Access-də verilənlər tipi deyil?
+a)	simvol
+b)	MEMO
+c)	OLE 
+d)	mətni
+e)	ədəd
+201.	Rastr qrafiki redaktorunda minimal obyekt nədir?
+a)	nöqtə (piksel)
+b)	qövs
+c)	dairə
+d)	düz xətt
+e)	vektor
+
+202.	Kompüter qrafikasının növləri hansıdır?
+a)	rastr, vektor, fraktal
+b)	nöqtə, vektor, fraktal
+c)	rastr, vektor, xətt
+d)	cədvəl, vektor, fraktal
+e)	nöqtə, xətt , cədvəl 
+
+203.	Vektor qrafikasında təsvirin əsas elementi nədir? 
+a)	xətt
+b)	qövs
+c)	dairə
+d)	nöqtə (piksel)
+e)	vektor
+
+204.	Bunlardan hansı vektor redaktorudur?
+a)	Corel Draw
+b)	Adobe Photoshop
+c)	Paint
+d)	Adobe İllustrator
+e)	Power Point
+
+205.	İnternetin yaranması hansı ilə aid edilir?
+a)	1972
+b)	1969
+c)	1975
+d)	1980
+e)	1985
+206.	Modem nədir?
+a)	texniki qurğudur
+b)	şəbəkə protokoludur
+c)	internet serveridir
+d)	poçt proqramıdır
+e)	musiqi oxutmaq üçün qurğudur
+
+207.	Elektron poçt nələri göndərməyə imkan verir?
+a)	məlumatı və ona əlavə edilmiş faylı
+b)	ancaq faylı
+c)	ancaq xəbəri
+d)	videotəsvirləri
+e)	şəkilləri
+
+208.	İnternetin ilk tarixi adı nədir?
+a)	ARPANET
+b)	NORAD
+c)	USENET
+d)	İNTRANET
+e)	ETHERNET
+209.	İnternetə qoşulmuş kompüterdə nəyin olması vacibdir?
+a)	İP ünvanın
+b)	web serverin
+c)	ev web səhifəsinin
+d)	domen adının
+e)	heç birinin
+
+210.	İnternet ünvanları hansılardır?
+a)	MAC ünvanlar, İP ünvanlar, işarətipli domen adlar
+b)	İP ünvanlar, Mac ünvanlar, çat ünvanları
+c)	İPX ünvanlar, SPX ünvanlar, şəbəkə ünvanları
+d)	WWW ünvanları, İP ünvanlar, istifadəçi ünvanları
+e)	ikili ünvanlar, domen adlar, TCP ünvanlar
+211.	e-poçtun vəzifəsi nədir?
+a)	müxtəlif kompüter sistemləri arasında informasiya mübadiləsi aparmaq
+b)	proqramlara baxmaq
+c)	internet səhifələrinə baxmaq
+d)	qrafik məlumatlarla işləmək
+e)	heç biri
+212.	İnternet hansı tip şəbəkəyə aiddir?
+a)	qlobal
+b)	korporativ
+c)	lokal
+d)	milli
+e)	heç biri
+213.	İnternet şəbəkəsində web-səhifəsinin istifadəsi üçün protokol hansıdır?
+a)	www
+b)	http
+c)	dns
+d)	zip
+e)	php
+214.	Lokal şəbəkələrin hansı əsas topologiyaları mövcuddur?
+a)	şin topologiyası, halqavari topologiya, ulduzvari topologiya
+b)	təcrid edilmiş topologiya, qloballaşdırılmış topologiya, qarşılıqlı topologiya
+c)	əlaqəli topologiya, ayrılmış topologiya, mürəkkəb topologiya
+d)	ardıcıl topologiya, şin topologiyası, paralel topologiya
+e)	halqavari topologiya, paralel topologiya, sistemli topologiya
+
+215.	İşçi stolun əsas elementləri hansı variantda düzgün göstərilmişdir?
+1.  Мой компютер	    2.  Mouse       3. Корзина     	4. Internet Explorer
+a)	1, 3, 4
+b)	2, 3, 4	
+c)	1, 2, 3
+d)	1, 2, 4
+e)	heç biri
+
+216.	Word mətn redakturunda sənədin əvvəlinə keçmək üçün klaviaturada hansı düymələrdən istifadə olunur?
+a)	ctrl+home
+b)	ctre+end
+c)	Alt+home
+d)	Alt+ end
+e)	Shift+home
+
+217.	Word mətn redakturunda sənədin sonuna keçmək üçün klaviaturada hansı düymələrdən istifadə olunur?
+a)	ctrl+end
+b)	ctrl+home
+c)	Alt+end
+d)	Alt+home
+e)	Shift+end
+
+218.	Word mətn redaktorunda hazır cədvələ sətir əlavə etmək üçün ТАБЛИЦА menyusundan hansı əmri seçmək lazımdır?
+a)	вставить
+b)	выделить
+c)	удалить
+d)	объединить
+e)	разбить
+219.	Word mətn redaktorunda mətn parçasını ayrı sahəyə kontekst menyu vasitəsilə köçürmək üçün MAUSE –un hansı düyməsındən istifadə olunur?
+a)	sağ
+b)	sol
+c)	orta
+d)	sağ+sol
+e)	heç biri
+220.	Word mətn redaktorunda hazır cədvələ sütun əlavə etmək üçün ТАБЛИЦА menyusundan hansı əmri seçmək lazımdır?
+a)	вставить
+b)	удалить
+c)	разбить
+d)	объединить
+e)	преобразовать
+221.	Microsoft Word proqramını yükləmək üçün aşağıdakı hansı ardıcıllıqdan   istifadə olunur?
+a)	пуск+программы
+b)	пуск +выключение
+c)	пуск +документы
+d)	пуск +выполнить
+e)	пуск +поиск
+222.	Microsoft Word proqramından çıxmaq üçün klaviaturada hansı düymələrdən istifadə olunur?
+a)	alt+f4
+b)	ctrl+home
+c)	ctrl+alt
+d)	ctrl+end
+e)	enter
+223.	 Microsoft Word -də yunan əlifbası və ya xüsusi simvolların mətnə əlavə edilməsi hansı        əmrlə yerinə yetirilir?
+a)	Вставка Символ
+b)	Вставка Сноска
+c)	Вставка Объект
+d)	Вставка Надпись
+e)	Вставка Закладка
+224.	Microsoft Word -də şriftin ölçüsünü dəyişmə menyusu necə adlanır?
+a)	Формат
+b)	Вставка
+c)	Сервис
+d)	Файл
+e)	Правка
+225.	Yaradılmış sənədi fayl formasında yaddaşda saxlamaq üçün hansı əmrdən         istifadə edilir?
+a)	Файл Сохранить как
+b)	Файл Сохранить
+c)	Файл Корзина
+d)	Файл Изменить
+e)	Файл Открыть
+226.	Çap edilmiş sənədə əvvəlcədən baxma rejimi hansı əmrlə yerinə yetirilir?
+a)	Файл Предварительный просмотр
+b)	Файл Увеличитель
+c)	Файл Изменить
+d)	Файл Мои документы страницы
+e)	Файл Параметры 
+227.	Word proqramında mətni sənədlərə riyazi ifadə və düsturları daxil etmək üçün         proqram (vasitə) necə adlanır?
+a)	MS Equation
+b)	Символы
+c)	Формулы
+d)	Вставка объекта
+e)	Вставка Закладка
+228.	Düstur daxil edildikdən sonra onu mətnin istənilən yerinə qoymaq üçün əmr        hansıdır?
+a)	Ctrl+V
+b)	Ctrl+Cut
+c)	Ctrl+X
+d)	Ctrl+P
+e)	Ctrl+L
+229.	Rəsmlərin yaradılması və redaktəsində hansı alətlər panelindən istifadə edilir?
+a)	Рисование
+b)	Обтекание
+c)	Сканирование
+d)	Копирование
+e)	Правописание
+
+
+230.	Excel fayllarınin tipi hansıdır ?
+a)	XLS	
+b)	COM 	
+c)	DOC		
+d)	SYS            
+e)	PAS
+
+231.	Elektron cədvəl nədir?
+a)	adi cədvəllərin və qrafiklərin kompüter ekvivalentidir
+b)	elmi-texniki və iqtisadi hesablama vasitəsidir
+c)	eksperiment nəticələrini mühafizə edən proqramdır
+d)	fayl ünvanlarını göstərən vasitədir
+e)	mətn redaktorudur
+
+232.	İşçi kitabı hazırlamaq üçün hansı əmrdən istifadə edilir?
+a)	Файл Создать
+b)	Файл Открыть
+c)	Файл Вставка
+d)	Файл Текушая ячейка
+e)	Файл Закрыть
+
+233.	Excel cədvəl prosessorunda sütunların sayı neçədir ?
+a)	256
+b)	255
+c)	128
+d)	250
+e)	216
+234.	Excel cədvəl prosessorunda düsturlar nələrdən ibarətdir ?
+a)	ədədlərdən, riyazi işarələrdən və hesablamalardan
+b)	müəyyən qaydada yerləşmiş operatorlardan
+c)	ədədlərdən, simvollardan və ifadələrdən
+d)	simvollardan və operatorlardan
+e)	heç birindən
+235.	Excel cədvəl prosessorunda vurma əməliyyatı necə göstərilir ?
+a)	2*2
+b)	2.2
+c)	2x2
+d)	2 (2)
+e)	2\2
+236.	Microsoft Excel proqramında =SUM(C3;C5;B2;A5) formulunun açılışı nədir.
+a)	=C3+C5+B2+A5               
+b)	=C3+C4+C5+B2              
+c)	=C3+B2+B1                              
+d)	=C5+B2+C1                      
+e)	=C3+C4+C5
+237.	Microsoft Excel proqramında =SUM(C3:C5;A1:A3) formulunun açılışı nədir.
+a)	=C3+C4+C5+A1+A2+A3                  
+b)	=C3+C5+A1               
+c)	=C3+2*A3                             
+d)	=C5+C4+A5                                        
+e)	=C3+C4+C5+3
+
+238.	İşçi vərəqin yuvaları hansı əmrlə müəyyən edilir?
+a)	Формат Ячейки
+b)	Формат Число
+c)	Формат Настройки
+d)	Формат  Рабочая книга
+e)	Формат  Документы
+239.	Excel cədvəl prosessorunda funksiyalar hansı işarə ilə başlayır?
+a)	=
+b)	+
+c)	x
+d)	≤
+e)	≠
+
+240.	Dövlət təşkilatlarına məxsus domen hansıdır?
+a)	gov			
+b)	az			
+c)	edu			
+d)	org			
+e)	net
+241.	Alətlər paneli üzərində miqyas sahəsi (ekranı böyüdüb-kiçiltmə sahəsi) hansı alətdir?
+a)	 	 
+b)	          	 
+c)	   		
+d)	    	 
+e)	         
+
+242.	.Alətlər paneli üzərində nümunəyə görə formatlaşdırma hansı alətdir?
+a)	    	  
+b)	   	 	
+c)	      	
+d)	   	 
+e)	   
+243.	Yeni fayl (boş səhifə) açmaq üçün hansı düyməni sıxmaq lazımdır? 
+a)	 	
+b)	          
+c)	   		
+d)	       	  
+e)	          
+244.	Faylı yaddaşa yazmaq üçün hansı düyməni sıxmaq lazımdır? 
+a)	 	 	
+b)	          
+c)	   	
+d)	       	 
+e)	          
+245.	Aşağıda göstərilmiş piktoqramlardan hansı qovluqdur?
+a)	    	
+b)	 	
+c)	  	        
+d)	    	
+e)	   
+246.	Aşağıda göstərilmiş piktoqramlardan hansı  səbətdir?
+a)	 	
+b)	  	
+c)	 	        
+d)	 	      
+e)	  
+247.	    şəkildəki alət hansı əmri yerinə yetirir?
+a)	Yaddaşdan informasiyanı lazım olan yerə qoymaq.  		
+b)	Lazım olan informasiyanı kəsib yaddaşa vermək.	     
+c)	Yaddaşdakı informasiyanı silmək.
+d)	Mətnin hər hansı bir formatlaşdırılmış hissəsinin formatını digər bir hissəyə mənimsətmək.  
+e)	Səhv əməliyyatı geri qaytarmaq.
+248.	Aşağıda göstərilmiş piktoqramlardan hansı  axtarış əmrini yerinə yetirir?
+a)	 	
+b)	 	
+c)	 	
+d)	 	
+e)	     
+
+249.	Windows Explorer-də faylları köçurmək uçun nə etmək lazımdır?
+a)	Ctrl duyməsi sıxılmıs vəziyyətdə faylı digər qovluq uzərinə surukləyib buraxmaq
+b)	Fayl uzərində sol duyməni bir dəfə sıxmaq
+c)	Shift duyməsi sıxılmıs vəziyyətdə faylı digər qovluq uzərində surukləyib buraxmaq
+d)	Fayl uzərində sol duyməni 2dəfə sıxmaq
+e)	Fayl uzərində sağ duyməni 2dəfə sıxmaq
+
+250.	Wwwpostbox@box.az İnternet şəbəkəsində elektron poçt ünvanıdır. Bu elektron ünvandakı istifadəçi adını müəyyən edin.
+A)	wwwpostbox 
+B)	 Postbox         
+C)www                
+D)box.az
+E)az
+
+
+
+
+
+
+    </textarea>
+    <button onclick="startQuiz()">İmtahanı Başlat</button>
+</div>
+
+<div class="container hidden" id="quizScreen">
+    <div style="display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; color: #555;">
+        <span id="progressText">Sual 1 / 10</span>
+        <span id="scoreText">Xal: 0</span>
+    </div>
+    <div class="question-box">
+        <div class="q-text" id="questionText">Sual mətni burada olacaq</div>
+        <div class="options" id="optionsContainer"></div>
+    </div>
+    <div id="feedback" style="text-align: center; margin-top: 10px; font-weight: bold; min-height: 24px;"></div>
+    <button id="nextBtn" onclick="nextQuestion()" class="hidden" style="background-color: #007bff;">Növbəti Sual</button>
+</div>
+
+<div class="container hidden" id="resultScreen">
+    <h2>Nəticə</h2>
+    <div class="result-box" id="finalScore"></div>
+    <button onclick="location.reload()">Yenidən Başla</button>
+</div>
+
+<script>
+    let questions = [];
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let isAnswered = false;
+
+    function startQuiz() {
+        const rawText = document.getElementById('rawInput').value;
+        questions = parseQuestions(rawText);
+        
+        if (questions.length === 0) {
+            alert("Sual tapılmadı! Formatı yoxlayın. (Məs: 1. Sual... a) cavab...)");
+            return;
+        }
+
+        // Sualları qarışdır
+        questions.sort(() => Math.random() - 0.5);
+
+        document.getElementById('setupScreen').classList.add('hidden');
+        document.getElementById('quizScreen').classList.remove('hidden');
+        showQuestion();
+    }
+
+    // Mətn təmizləyici funksiya (lazımsız enter-ləri və boşluqları silir)
+    function cleanText(str) {
+        if (!str) return "";
+        return str.replace(/\s+/g, ' ').trim();
+    }
+
+    function parseQuestions(text) {
+        // Regex: a), b), c), d), e) variantlarını axtarır.
+        // (?i) istifadə etmirik, çünki sən xüsusi olaraq balaca hərflərlə göndərdin.
+        const regex = /(\d+)[\.\)]([\s\S]*?)a\)([\s\S]*?)b\)([\s\S]*?)c\)([\s\S]*?)d\)([\s\S]*?)e\)([\s\S]*?)(?=\n\s*\d+[\.\)]|$)/g;
+        
+        let matches;
+        let parsed = [];
+
+        while ((matches = regex.exec(text)) !== null) {
+            // "a" variantı (qrup 3) həmişə düzgün qəbul edilir
+            
+            let variants = [
+                { text: cleanText(matches[3]), correct: true },  // a)
+                { text: cleanText(matches[4]), correct: false }, // b)
+                { text: cleanText(matches[5]), correct: false }, // c)
+                { text: cleanText(matches[6]), correct: false }, // d)
+                { text: cleanText(matches[7]), correct: false }  // e)
+            ];
+
+            parsed.push({
+                question: cleanText(matches[2]),
+                variants: variants
+            });
+        }
+        return parsed;
+    }
+
+    function showQuestion() {
+        isAnswered = false;
+        let q = questions[currentQuestionIndex];
+        
+        document.getElementById('questionText').innerText = `${currentQuestionIndex + 1}. ${q.question}`;
+        document.getElementById('progressText').innerText = `Sual ${currentQuestionIndex + 1} / ${questions.length}`;
+        document.getElementById('feedback').innerText = "";
+        document.getElementById('nextBtn').classList.add('hidden');
+
+        let optionsDiv = document.getElementById('optionsContainer');
+        optionsDiv.innerHTML = "";
+
+        // Variantları qarışdır
+        let shuffledVariants = [...q.variants].sort(() => Math.random() - 0.5);
+
+        shuffledVariants.forEach(v => {
+            let btn = document.createElement('button');
+            btn.className = 'option-btn';
+            btn.innerText = v.text;
+            btn.onclick = () => checkAnswer(btn, v.correct);
+            optionsDiv.appendChild(btn);
+        });
+    }
+
+    function checkAnswer(btn, isCorrect) {
+        if (isAnswered) return;
+        isAnswered = true;
+
+        let buttons = document.querySelectorAll('.option-btn');
+        
+        if (isCorrect) {
+            btn.classList.add('correct');
+            score++;
+            document.getElementById('feedback').innerText = "✅ Düzgündür!";
+            document.getElementById('feedback').style.color = "green";
+        } else {
+            btn.classList.add('wrong');
+            document.getElementById('feedback').innerText = "❌ Səhvdir!";
+            document.getElementById('feedback').style.color = "red";
+            
+            buttons.forEach(b => {
+                // Mətni yoxlayıb düzgün cavabı tapırıq
+                let originalQ = questions[currentQuestionIndex].variants.find(v => v.correct);
+                if(b.innerText === originalQ.text) {
+                    b.classList.add('correct');
+                }
+            });
+        }
+
+        document.getElementById('scoreText').innerText = `Xal: ${score}`;
+        
+        if (currentQuestionIndex < questions.length - 1) {
+            document.getElementById('nextBtn').classList.remove('hidden');
+        } else {
+            setTimeout(showResult, 2000);
+        }
+    }
+
+    function nextQuestion() {
+        currentQuestionIndex++;
+        showQuestion();
+    }
+
+    function showResult() {
+        document.getElementById('quizScreen').classList.add('hidden');
+        document.getElementById('resultScreen').classList.remove('hidden');
+        document.getElementById('finalScore').innerText = `Siz ${questions.length} sualdan ${score} düzgün cavab yazdınız.`;
+    }
+</script>
+
+</body>
+</html>
